@@ -1,0 +1,16 @@
+{
+  "name": "White Peacock AI Readiness Assessment",
+  "short_name": "AI Assessment",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#B00020",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
